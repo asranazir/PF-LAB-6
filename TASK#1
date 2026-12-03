@@ -1,0 +1,47 @@
+#include <stdio.h>
+
+int main()
+{
+    int n, i;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    
+    printf("\nUsing FOR loop:\n");
+
+    for(i = 1; i <= 10; i++)
+    {
+        printf("%d x %d = %d\n", n, i, n*i);
+    }
+    
+    printf("\nUsing WHILE loop:\n");
+
+    i = 1;
+
+    while(i <= 10)
+    {
+        printf("%d x %d = %d\n", n, i, n*i);
+        i++;
+    }
+    
+    printf("\nUsing DO-WHILE loop:\n");
+
+    i = 1;
+
+    do
+    {
+        printf("%d x %d = %d\n", n, i, n*i);
+        i++;
+    }
+    while(i <= 10);
+
+    i = 20;
+
+    do
+    {
+        printf("\nThis will print once!");
+    }
+    while(i <= 10);
+
+    return 0;
+}

@@ -1,0 +1,61 @@
+#include <stdio.h>
+
+int main()
+{
+    int choice, n, i;
+
+    do
+    {
+        printf("\n1. Check Even or Odd");
+        printf("\n2. Square of a Number");
+        printf("\n3. Print Numbers from 1 to n");
+        printf("\n4. Exit");
+
+        printf("\nEnter your choice: ");
+        scanf("%d", &choice);
+
+        switch(choice)
+        {
+            case 1:
+                printf("Enter a number: ");
+                scanf("%d", &n);
+
+                if(n % 2 == 0)
+                    printf("Even");
+                else
+                    printf("Odd");
+
+                break;
+
+            case 2:
+                printf("Enter a number: ");
+                scanf("%d", &n);
+
+                printf("Square = %d", n * n);
+
+                break;
+
+            case 3:
+                printf("Enter a number: ");
+                scanf("%d", &n);
+
+                for(i = 1; i <= n; i++)
+                {
+                    printf("%d ", i);
+                }
+
+                break;
+
+            case 4:
+                printf("Exiting program");
+                break;
+
+            default:
+                printf("Invalid choice");
+        }
+
+    }
+    while(choice != 4);
+
+    return 0;
+}

@@ -1,0 +1,67 @@
+#include <stdio.h>
+
+int main()
+{
+    char str[50];
+    int i, length = 0;
+    int vowels = 0, consonants = 0, digits = 0;
+
+    printf("Enter a string: ");
+    fgets(str, 50, stdin);
+
+    for(i = 0; str[i] != '\0' && str[i] != '\n'; i++)
+    {
+        length++;
+    }
+
+    printf("Length = %d\n", length);
+
+    for(i = 0; i < length; i++)
+    {
+        if(str[i] == 'a' || str[i] == 'e' ||
+           str[i] == 'i' || str[i] == 'o' ||
+           str[i] == 'u' || str[i] == 'A' ||
+           str[i] == 'E' || str[i] == 'I' ||
+           str[i] == 'O' || str[i] == 'U')
+        {
+            vowels++;
+        }
+        else if((str[i] >= 'a' && str[i] <= 'z') ||
+                (str[i] >= 'A' && str[i] <= 'Z'))
+        {
+            consonants++;
+        }
+        else if(str[i] >= '0' && str[i] <= '9')
+        {
+            digits++;
+        }
+    }
+
+    printf("Vowels = %d\n", vowels);
+    printf("Consonants = %d\n", consonants);
+    printf("Digits = %d\n", digits);
+
+    for(i = 0; i < length; i++)
+    {
+        if(str[i] >= 'a' && str[i] <= 'z')
+        {
+            str[i] = str[i] - 32;
+        }
+    }
+
+    printf("Upper = ");
+
+    for(i = 0; i < length; i++)
+    {
+        printf("%c", str[i]);
+    }
+    
+    printf("\nReversed = ");
+
+    for(i = length - 1; i >= 0; i--)
+    {
+        printf("%c", str[i]);
+    }
+
+    return 0;
+}
